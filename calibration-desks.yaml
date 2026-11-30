@@ -29,12 +29,7 @@ custom-fields:
 
   - name: Vehicle
     argument-name: vehicle
-    type: ComboBox
-    required: true
-    values:
-      - Vehicle 1
-      - Vehicle 2
-      - attribute-suid: "T31_96"
+   
 
   - name: Vehicle Hidden
     argument-name: vehicle_hidden
